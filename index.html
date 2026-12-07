@@ -1,1 +1,170 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>EMS WorkHub | Employee Management System</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f1f5f9;
+            color: #1e293b;
+            line-height: 1.7;
+        }
+        header {
+            background: #14263b;
+            color: white;
+            text-align: center;
+            padding: 65px 20px;
+        }
+        main {
+            max-width: 1100px;
+            margin: auto;
+            padding: 25px;
+        }
+        section {
+            background: white;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 12px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+        }
+        .metric {
+            background: #e8eef6;
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px;
+        }
+        .metric strong {
+            display: block;
+            font-size: 32px;
+            color: #2563eb;
+        }
+        h2 { color: #14263b; }
+        footer {
+            background: #14263b;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>EMS WorkHub</h1>
+    <p>Employee Management System — Version 3.1</p>
+    <p>Personal Software Development and Learning Project</p>
+</header>
+
+<main>
+    <section>
+        <h2>About the Project</h2>
+        <p>
+            EMS WorkHub is an educational software project
+            designed to explore employee management,
+            authentication, authorization, database management
+            and secure backend development.
+        </p>
+        <p>
+            This is a non-commercial personal learning project.
+            The application currently runs in a local
+            development environment.
+        </p>
+    </section>
+
+    <section>
+        <h2>Project Achievements</h2>
+        <div class="grid">
+            <div class="metric">
+                <strong>11</strong>Database Tables
+            </div>
+            <div class="metric">
+                <strong>31</strong>API Endpoints
+            </div>
+            <div class="metric">
+                <strong>4</strong>User Roles
+            </div>
+            <div class="metric">
+                <strong>19</strong>Permissions
+            </div>
+            <div class="metric">
+                <strong>52</strong>Passing Local Tests
+            </div>
+            <div class="metric">
+                <strong>2</strong>Dashboard Charts
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Technology Stack</h2>
+        <ul>
+            <li>Python and FastAPI</li>
+            <li>PostgreSQL and asyncpg</li>
+            <li>HTML, CSS and JavaScript</li>
+            <li>JWT Authentication</li>
+            <li>Argon2id Password Hashing</li>
+            <li>Pydantic Validation</li>
+            <li>Pytest Automated Testing</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Application Features</h2>
+        <ul>
+            <li>Employee and account management</li>
+            <li>Department and team management</li>
+            <li>Task creation, assignment and tracking</li>
+            <li>Role-based access control</li>
+            <li>Individual user permission management</li>
+            <li>Primary administrator protection</li>
+            <li>Session management and token revocation</li>
+            <li>Audit logging and reporting</li>
+            <li>Interactive dashboard charts</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Development Roadmap</h2>
+        <ul>
+            <li>V3.0 — Core application development</li>
+            <li>V3.1 — Individual permission management</li>
+            <li>Future — SMTP email integration</li>
+            <li>Future — Email notifications</li>
+            <li>Future — Cloud deployment</li>
+            <li>Future — Advanced authentication</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Project Status</h2>
+        <p>
+            Version 3.1 completed on December 7, 2026.
+            Further security review is required before
+            public application deployment.
+        </p>
+        <p>
+            This website provides project information only.
+            No employee records or sensitive application
+            credentials are hosted here.
+        </p>
+    </section>
+</main>
+
+<footer>
+    EMS WorkHub &copy; 2026 |
+    Personal Learning Project
+</footer>
+
+</body>
+</html>
+
